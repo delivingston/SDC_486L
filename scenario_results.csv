@@ -1,0 +1,5 @@
+Player Key,Scenario,Predicted Salary,Scenario Type,Description,Salary Change,Percent Change
+samuel_morin,Baseline Player,1.2833134e+06,Baseline,Original player information,0.0,0.0
+samuel_morin,Early First-Round Pick,1.3520472e+06,Draft Position,Draft round 1 and overall pick 5,68733.875,0.0535597
+samuel_morin,Late-Round Pick,1.1600361e+06,Draft Position,Draft round 7 and overall pick 210,-123277.25,-0.09606169
+samuel_morin,Improved Performance,1.2683151e+06,Player Performance,"Games, goals, assists, and points increased",-14998.25,-0.01168713
